@@ -111,8 +111,8 @@ graph TD
 |---|---|
 | **Frontend** | React 19, Vite 7, Tailwind CSS v4 |
 | **Backend** | Python, FastAPI, SQLAlchemy |
-| **LLM** | Google Gemini (swappable — also supports local Llama via GGUF) |
-| **Vector DB** | ChromaDB with sentence-transformer embeddings |
+| **LLM** |  Local Llama3 8b via GGUF / Google Gemini (swappable) |
+| **Vector DB** | ChromaDB with gemini embedding 2 for text/audio/video with a fallback to sentence-transformer embeddings |
 | **Keyword Search** | BM25 (rank-bm25) with custom food ontology tokenizer |
 | **Database** | PostgreSQL (prod) / SQLite (dev) |
 | **Auth** | JWT (email/password) + OTP (phone) |
@@ -223,6 +223,7 @@ Actively developed. Current features:
 - Grocery shopping pipeline
 - Phone OTP + email/password auth
 - Merchant dashboard (separate app)
+- Rider dashboard (separate app)
 
 ---
 
