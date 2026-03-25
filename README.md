@@ -27,46 +27,46 @@ User (React SPA)
     │
     ▼
 ┌─────────────────────────────────────────────────────────┐
-│                    FastAPI Backend                        │
-│                                                          │
-│  ┌──────────────┐    ┌──────────────┐                   │
-│  │   Domain      │───▶│   Cuisine    │                   │
-│  │  Classifier   │    │  Classifier  │                   │
-│  │ (2-tier:      │    │ (sub-intent  │                   │
-│  │  keyword →    │    │  routing)    │                   │
-│  │  LLM fallback)│    └──────┬───────┘                   │
-│  └──────┬────────┘           │                           │
-│         ▼                    ▼                            │
-│  ┌─────────────────────────────────────┐                 │
-│  │         DECIDER (LLM Call #1)        │                 │
-│  │  Analyzes intent + history →         │                 │
-│  │  outputs structured JSON action      │                 │
-│  │  (which tool to call + args)         │                 │
-│  └──────────────┬──────────────────────┘                 │
-│                 ▼                                         │
-│  ┌─────────────────────────────────────┐                 │
-│  │           TOOL EXECUTION             │                 │
-│  │                                      │                 │
-│  │  ┌─────────┐    ┌────────────────┐  │                 │
-│  │  │  BM25   │    │   ChromaDB     │  │                 │
-│  │  │ Keyword │    │   Vector       │  │                 │
-│  │  │ Search  │    │   Similarity   │  │                 │
-│  │  └────┬────┘    └───────┬────────┘  │                 │
-│  │       └────────┬────────┘           │                 │
-│  │                ▼                    │                 │
-│  │     Reciprocal Rank Fusion          │                 │
-│  │     + MMR Diversity Re-ranking      │                 │
-│  └──────────────┬──────────────────────┘                 │
-│                 ▼                                         │
-│  ┌─────────────────────────────────────┐                 │
-│  │      SYNTHESIZER (LLM Call #2)       │                 │
-│  │  Takes tool results → generates      │                 │
-│  │  warm, persona-driven response       │                 │
-│  └─────────────────────────────────────┘                 │
-│                                                          │
-│  Session State Machine                                   │
-│  discovery → refinement → checkout → completed           │
-│                                                          │
+│                    FastAPI Backend                      │
+│                                                         │
+│  ┌───────────────┐     ┌──────────────┐                 │
+│  │   Domain      │───▶ │   Cuisine    │                 │
+│  │  Classifier   │     │  Classifier  │                 │
+│  │ (2-tier:      │     │ (sub-intent  │                 │
+│  │  keyword →    │     │  routing)    │                 │
+│  │  LLM fallback)│     └──────┬───────┘                 │
+│  └──────┬────────┘           │                          │
+│         ▼                    ▼                          │
+│  ┌─────────────────────────────────────┐                │
+│  │         DECIDER (LLM Call #1)       │                │
+│  │  Analyzes intent + history →        │                │
+│  │  outputs structured JSON action     │                │
+│  │  (which tool to call + args)        │                │
+│  └──────────────┬──────────────────────┘                │
+│                 ▼                                       │
+│  ┌─────────────────────────────────────┐                │
+│  │           TOOL EXECUTION            │                │
+│  │                                     │                │
+│  │  ┌─────────┐    ┌────────────────┐  │                │
+│  │  │  BM25   │    │   ChromaDB     │  │                │
+│  │  │ Keyword │    │   Vector       │  │                │
+│  │  │ Search  │    │   Similarity   │  │                │
+│  │  └────┬────┘    └───────┬────────┘  │                │
+│  │       └────────┬────────┘           │                │
+│  │                ▼                    │                │
+│  │     Reciprocal Rank Fusion          │                │
+│  │     + MMR Diversity Re-ranking      │                │
+│  └──────────────┬──────────────────────┘                │
+│                 ▼                                       │
+│  ┌─────────────────────────────────────┐                │
+│  │      SYNTHESIZER (LLM Call #2)      │                │
+│  │  Takes tool results → generates     │                │
+│  │  warm, persona-driven response      │                │
+│  └─────────────────────────────────────┘                │
+│                                                         │
+│  Session State Machine                                  │
+│  discovery → refinement → checkout → completed          │
+│                                                         │
 └─────────────────────────────────────────────────────────┘
     │                           │
     ▼                           ▼
