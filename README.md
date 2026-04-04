@@ -8,15 +8,20 @@
 
 ## Screenshots
 
-<!-- Replace these with your actual screenshots -->
-
-| Chat & Discovery | Menu Search | Cart & Checkout |
-|:---:|:---:|:---:|
-| ![Chat](screenshots/chat.png) | ![Search](screenshots/search.png) | ![Checkout](screenshots/checkout.png) |
-
-| Dark Mode | Welcome Screen | Order Tracking |
-|:---:|:---:|:---:|
-| ![Dark](screenshots/dark-mode.png) | ![Welcome](screenshots/welcome.png) | ![Tracking](screenshots/tracking.png) |
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/main%20app%20ss/WhatsApp%20Image%202026-04-04%20at%2011.06.48%20PM%20%282%29.jpeg" width="180"/><br/><sub>AI Chat Discovery</sub></td>
+    <td align="center"><img src="screenshots/main%20app%20ss/WhatsApp%20Image%202026-04-04%20at%2011.06.47%20PM.jpeg" width="180"/><br/><sub>Deals Store</sub></td>
+    <td align="center"><img src="screenshots/main%20app%20ss/WhatsApp%20Image%202026-04-04%20at%2011.06.48%20PM.jpeg" width="180"/><br/><sub>Today's Deals</sub></td>
+    <td align="center"><img src="screenshots/main%20app%20ss/WhatsApp%20Image%202026-04-04%20at%2011.06.48%20PM%20%281%29.jpeg" width="180"/><br/><sub>Restaurant Discovery</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/main%20app%20ss/WhatsApp%20Image%202026-04-04%20at%2011.06.49%20PM.jpeg" width="180"/><br/><sub>Restaurant Menu</sub></td>
+    <td align="center"><img src="screenshots/main%20app%20ss/WhatsApp%20Image%202026-04-04%20at%2011.06.49%20PM%20%281%29.jpeg" width="180"/><br/><sub>Pure Veg Options</sub></td>
+    <td align="center"><img src="screenshots/main%20app%20ss/Screenshot%202026-04-04%20232406.png" width="180"/><br/><sub>Live Order Tracking</sub></td>
+    <td align="center"><img src="screenshots/main%20app%20ss/Screenshot%202026-04-04%20232420.png" width="180"/><br/><sub>Delivery Confirmed</sub></td>
+  </tr>
+</table>
 
 ---
 
