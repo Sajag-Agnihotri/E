@@ -8,6 +8,21 @@ Two companion React Native apps vibe-coded alongside E's core platform. Both are
 
 A mobile dashboard for restaurant partners to manage their live operations — orders, menu, analytics, and payouts — all from their phone.
 
+<table>
+  <tr>
+    <td align="center"><img src="merchant-app/orders-dashboard.png" width="180"/><br/><sub>Live Orders</sub></td>
+    <td align="center"><img src="merchant-app/orders-ready-for-pickup.png" width="180"/><br/><sub>Ready for Pickup</sub></td>
+    <td align="center"><img src="merchant-app/analytics-overview.png" width="180"/><br/><sub>Analytics Overview</sub></td>
+    <td align="center"><img src="merchant-app/analytics-revenue-trend.png" width="180"/><br/><sub>Revenue Trend</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="merchant-app/menu-management.png" width="180"/><br/><sub>Menu Management</sub></td>
+    <td align="center"><img src="merchant-app/order-history.png" width="180"/><br/><sub>Order History</sub></td>
+    <td align="center"><img src="merchant-app/settings-business-info.png" width="180"/><br/><sub>Business Profile</sub></td>
+    <td align="center"><img src="merchant-app/settings-banking.png" width="180"/><br/><sub>Banking & Payouts</sub></td>
+  </tr>
+</table>
+
 ### What's Built
 
 **Live Orders**
@@ -30,6 +45,21 @@ Business profile (owner name, restaurant name, address, category, phone, hours, 
 ## Rider App
 
 A mobile dashboard for delivery partners. Handles the full delivery lifecycle — going online, receiving orders, PIN-based pickup confirmation, and navigation to the customer.
+
+<table>
+  <tr>
+    <td align="center"><img src="rider-app/dashboard.png" width="180"/><br/><sub>Dashboard</sub></td>
+    <td align="center"><img src="rider-app/new-order-offer.png" width="180"/><br/><sub>New Order Offer</sub></td>
+    <td align="center"><img src="rider-app/pickup-pin-entry.png" width="180"/><br/><sub>Pickup PIN Entry</sub></td>
+    <td align="center"><img src="rider-app/pickup-pin-confirmed.png" width="180"/><br/><sub>PIN Confirmed</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="rider-app/out-for-delivery.png" width="180"/><br/><sub>Out for Delivery</sub></td>
+    <td align="center"><img src="rider-app/earnings.png" width="180"/><br/><sub>Earnings</sub></td>
+    <td align="center"><img src="rider-app/settings.png" width="180"/><br/><sub>Settings</sub></td>
+    <td></td>
+  </tr>
+</table>
 
 ### What's Built
 
