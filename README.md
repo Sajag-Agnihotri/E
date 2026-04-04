@@ -1,6 +1,6 @@
-# E — AI-Powered Food Ordering Agent
+# E — Voice First AI assistant for daily lifestyle
 
-> A conversational food ordering app powered by a two-stage LLM agent pipeline, hybrid search (BM25 + vector), and real-time session state management.
+> Connecting everything starting with food but later expanding into groceries, cabs, bikes, trains, flights to hotels. Reducing extraction, complexity, digital literacy gap for everyone.
 
 **E** lets users discover and order food through natural language. Instead of scrolling through endless menus, you just talk — *"I'm craving something spicy and cheesy"* — and E finds the best matches across hundreds of restaurants, presents them conversationally, and handles the full checkout flow.
 
